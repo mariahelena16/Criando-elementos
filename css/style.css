@@ -1,0 +1,25 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+.estilo {
+    background-color: lightpink;
+    padding: 30px;
+    margin: 10px;
+    color: white;
+
+}
+
+.fundo {
+    background-color: black;
+}
+.dark {
+    background-color: #000000;
+    color: #ddd;
+}
+.light {
+    background-color: white;
+    color: black;
+}
